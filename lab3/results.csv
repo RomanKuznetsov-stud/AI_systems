@@ -1,0 +1,7 @@
+﻿Розділ,Модель,Параметри (M),Час інференсу (с),Accuracy,F1,Модель × налаштування
+5.2 Порівняння моделей,tabularisai/multilingual-sentiment-analysis,135.3,0.1522,0.75,0.6667,
+5.2 Порівняння моделей,nlptown/bert-base-multilingual-uncased-sentiment,167.4,0.1943,0.5,0.0,
+5.3 Експерименти,,,,0.75,0.7059,"nlptown/bert-base-multilingual-uncased-sentiment | 1. Базові (threshold=0.50, max_length=512)"
+5.3 Експерименти,,,,0.7,0.625,"nlptown/bert-base-multilingual-uncased-sentiment | 2. Підвищений поріг (threshold=0.75, max_length=512)"
+5.3 Експерименти,,,,0.55,0.1818,"nlptown/bert-base-multilingual-uncased-sentiment | 3. Жорсткий поріг (threshold=0.90, max_length=512)"
+5.3 Експерименти,,,,0.7,0.625,"nlptown/bert-base-multilingual-uncased-sentiment | 4. Обрізання контексту (threshold=0.50, max_length=8)"
